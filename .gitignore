@@ -1,0 +1,13 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+ios/Pods/
+ios/.symlinks/
+
+# Android
+android/.gradle/
+android/app/build/
+
+# Server Keys (IMPORTANT)
+assets/server_keys.json
